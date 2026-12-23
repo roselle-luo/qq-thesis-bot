@@ -5,10 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "qq-thesis-bot"
 version = "0.1.0"
-description = "Monitor graduation thesis QQ group advisor messages via OneBot v11, process tasks with Antigravity (agy), and deliver revisable reply drafts to your main QQ."
+description = "Monitor graduation thesis QQ group advisor messages via OneBot v11, process tasks with pluggable AI CLIs (agy, codex, opencode, custom), and deliver revisable reply drafts to your main QQ."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT-NC" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [
   { name = "Zhangluo", email = "643733581@qq.com" }
 ]

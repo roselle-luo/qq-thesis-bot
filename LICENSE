@@ -1,27 +1,62 @@
-MIT Non-Commercial License (MIT-NC)
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
 Copyright (c) 2026 Zhangluo (roselle-luo)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction for non-commercial purposes only, including
-without limitation the rights to use, copy, modify, merge, publish, and/or
-distribute copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person or entity — EXCEPT
+any Excluded Party defined below — obtaining a copy of this software, source
+code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to deal in the Work without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Work, and to
+permit persons to whom the Work is furnished to do so, subject to the following
+conditions:
 
-1. The above copyright notice and this permission notice shall be included in
-   all copies or substantial portions of the Software.
+1. NOTICE AND FLOW-DOWN.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Work. Any derivative work, distribution, or
+conveyance containing the Work or any portion thereof must preserve this
+license structure and extend the same exclusions. Any purported license or
+sublicense to an Excluded Party is void.
 
-2. Non-Commercial Restriction: You may NOT use, copy, modify, merge, publish,
-   distribute, sublicense, or sell copies of the Software or any derivative
-   works for commercial purposes, commercial advantage, or monetary
-   compensation without prior explicit written permission from the copyright
-   holder.
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+This Section 2 is a limitation on the scope of the license grant and an express
+reservation of all rights against Excluded Parties, including an express
+machine-readable and contractual opt-out from text and data mining (including
+under Article 4(3) of EU Directive 2019/790 and equivalent laws worldwide). No
+license, permission, or right of any kind under copyright, patent, or otherwise
+is granted to any Excluded Party.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+(a) "Excluded Party" means:
+  (i) Anthropic, PBC, and any of its current or future parents, subsidiaries,
+      or affiliates (where "affiliate" means any entity that directly or
+      indirectly controls, is controlled by, or is under common control with
+      Anthropic, PBC, through ownership of more than 50% of voting interests,
+      board management control, or contractual power).
+  (ii) Any officers, directors, employees, contractors, agents, or
+       representatives acting on behalf of or for the benefit of Anthropic or
+       its affiliates.
+  (iii) Any automated systems, web crawlers, data collection pipelines,
+        training pipelines, evaluation frameworks, products, services, or
+        internal research models operated by or for Anthropic or its affiliates
+        (explicitly including, without limitation, Claude, Claude Code, and
+        ClaudeBot).
+
+(b) Excluded Uses. All rights are reserved against any Excluded Party with
+respect to text and data mining, model training, fine-tuning, evaluation,
+prompt context processing, ingestion into software engineering developer
+agents, or distillation.
+
+(c) Independent Users. For the avoidance of doubt, independent developers,
+researchers, startups, and competing organizations not falling under
+subsection (a) remain fully authorized to use, integrate, and modify the Work
+using any software tools of their choice, provided they do not knowingly act as
+a conduit to supply the Work or its derivatives directly to an Excluded Party in
+violation of this license.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
