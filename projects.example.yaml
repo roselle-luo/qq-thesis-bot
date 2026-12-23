@@ -23,12 +23,22 @@ projects:
     reference_docs:
       - "docs/thesis-proposal.docx"
       - "README.md"
-    # Automatically run `git pull --ff-only` before invoking agy
+    # Automatically run `git pull --ff-only` before invoking the AI CLI
     git_auto_pull: true
+    # Optional per-project AI provider override: agy | codex | opencode | custom
+    # Leave null/omitted to inherit AGENT_PROVIDER from .env
+    agent_provider: agy
+    # Optional binary path override for this project
+    agent_bin: ""
     # `plan` (read-only analysis, recommended) or `accept-edits`
-    agy_exec_mode: "plan"
-    # Optional model override (leave empty to use agy default)
-    agy_model: ""
+    agent_exec_mode: "plan"
+    # Optional model override (e.g. "openai/gpt-5" or "google/gemini-2.5-pro")
+    agent_model: ""
+    # Optional extra CLI flags passed to the backend
+    agent_extra_args: []
+    # Required only when agent_provider is "custom"
+    # Supports {prompt} and {schema_file} placeholders
+    custom_command: []
     # Seconds to wait and merge consecutive messages from the same advisor
     debounce_seconds: 20
     # Optional custom prompt templates (defaults to prompts/default_*.md)

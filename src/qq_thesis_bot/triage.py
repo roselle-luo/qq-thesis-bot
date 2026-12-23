@@ -14,7 +14,7 @@ from pydantic import BaseModel
 from qq_thesis_bot.config import ProjectConfig
 
 if TYPE_CHECKING:
-    from qq_thesis_bot.agy_runner import AgyRunner
+    from qq_thesis_bot.agent_runner import MultiAgentRunner
 
 logger = logging.getLogger(__name__)
 
@@ -143,7 +143,7 @@ def render_triage_prompt(project: ProjectConfig, teacher_message: str) -> str:
 async def triage_messages(
     project: ProjectConfig,
     combined_text: str,
-    runner: AgyRunner,
+    runner: MultiAgentRunner,
 ) -> TriageDecision:
     """Run structured triage via agy and validate into TriageDecision."""
     prompt = render_triage_prompt(project, combined_text)

@@ -71,7 +71,7 @@ async def test_revise_reply_falls_back_when_resume_fails(tmp_path: Path) -> None
         }
     )
     mock_exec = AsyncMock(side_effect=[RuntimeError("resume failed"), fallback_json])
-    runner._exec_agy = mock_exec  # type: ignore[method-assign]
+    runner._exec_cmd = mock_exec  # type: ignore[method-assign]
 
     out = await runner.revise_reply(project, task, "语气更礼貌")
     assert out.reply_to_teacher == "新回复"

@@ -6,7 +6,7 @@ import asyncio
 import logging
 from dataclasses import dataclass
 
-from qq_thesis_bot.agy_runner import AgyRunner
+from qq_thesis_bot.agent_runner import MultiAgentRunner
 from qq_thesis_bot.config import AppConfig, ProjectConfig
 from qq_thesis_bot.onebot_client import OneBotClient, ParsedMessage
 from qq_thesis_bot.revision_handler import RevisionHandler, format_draft_messages
@@ -32,10 +32,7 @@ class ThesisBotApp:
     def __init__(self, config: AppConfig) -> None:
         self.config = config
         self.storage = TaskStorage(config.global_cfg.db_path)
-        self.runner = AgyRunner(
-            agy_bin=config.global_cfg.agy_bin,
-            timeout_seconds=config.global_cfg.agy_timeout_seconds,
-        )
+        self.runner = MultiAgentRunner(config.global_cfg)
         self.onebot = OneBotClient(
             ws_url=config.global_cfg.onebot_ws_url,
             access_token=config.global_cfg.onebot_access_token,
