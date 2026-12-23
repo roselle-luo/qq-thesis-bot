@@ -1,0 +1,18 @@
+[Unit]
+Description=qq-thesis-bot (Graduation Thesis QQ Monitor & Antigravity Assistant)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/qq-thesis-bot
+EnvironmentFile=/opt/qq-thesis-bot/.env
+ExecStart=/opt/qq-thesis-bot/.venv/bin/qq-thesis-bot
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
