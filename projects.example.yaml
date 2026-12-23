@@ -1,0 +1,36 @@
+# Multi-project configuration for qq-thesis-bot.
+# Copy this file to `projects.yaml` and fill in your own QQ numbers and paths.
+# `projects.yaml` is gitignored so your personal info is never committed.
+
+projects:
+  - id: thesis-main
+    name: "本科毕业设计"
+    # Local or server path to your thesis repository
+    workspace_dir: "/srv/projects/my-thesis"
+    # QQ group IDs to monitor for advisor messages
+    group_ids:
+      - 123456789
+    # Advisor QQ numbers in the group
+    teacher_qq_ids:
+      - 987654321
+    # Your main QQ number (bot ONLY sends drafts to this account and accepts revisions from it)
+    main_qq_id: 111222333
+    # Used by triage to judge whether a message is addressed to you
+    student_name: "张三"
+    student_aliases:
+      - "小张"
+    # Relative paths inside workspace_dir to prioritize when drafting replies
+    reference_docs:
+      - "docs/thesis-proposal.docx"
+      - "README.md"
+    # Automatically run `git pull --ff-only` before invoking agy
+    git_auto_pull: true
+    # `plan` (read-only analysis, recommended) or `accept-edits`
+    agy_exec_mode: "plan"
+    # Optional model override (leave empty to use agy default)
+    agy_model: ""
+    # Seconds to wait and merge consecutive messages from the same advisor
+    debounce_seconds: 20
+    # Optional custom prompt templates (defaults to prompts/default_*.md)
+    triage_prompt_file: "prompts/default_triage.md"
+    reply_prompt_file: "prompts/default_reply.md"
