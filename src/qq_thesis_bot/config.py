@@ -64,7 +64,9 @@ class AppConfig(BaseModel):
             seen.add(p.id)
         return projects
 
-    def find_projects_for_group_teacher(self, group_id: int, teacher_qq: int) -> list[ProjectConfig]:
+    def find_projects_for_group_teacher(
+        self, group_id: int, teacher_qq: int
+    ) -> list[ProjectConfig]:
         """Return all projects monitoring the given (group_id, teacher_qq) pair."""
         return [
             p

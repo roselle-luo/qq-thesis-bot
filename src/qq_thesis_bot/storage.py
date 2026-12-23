@@ -116,7 +116,9 @@ class TaskStorage:
         with self._conn:
             self._conn.execute(
                 """
-                INSERT OR IGNORE INTO processed_messages (message_id, group_id, sender_id, created_at)
+                INSERT OR IGNORE INTO processed_messages (
+                    message_id, group_id, sender_id, created_at
+                )
                 VALUES (?, ?, ?, ?)
                 """,
                 (message_id, group_id, sender_id, _utc_now()),

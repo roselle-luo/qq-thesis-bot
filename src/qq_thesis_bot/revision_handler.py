@@ -73,7 +73,9 @@ class RevisionHandler:
                 return
             lines = ["最近任务列表："]
             for t in tasks:
-                lines.append(f"#{t.id} [v{t.version}][{t.status}] ({t.project_id}) {t.task_summary}")
+                lines.append(
+                    f"#{t.id} [v{t.version}][{t.status}] ({t.project_id}) {t.task_summary}"
+                )
             await self.send_dm(sender_id, "\n".join(lines))
             return
 
