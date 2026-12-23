@@ -23,12 +23,12 @@ ssh -L 6099:127.0.0.1:6099 your_user@your_server_ip
 1. 使用 **专门的 QQ 小号** 扫码登录（避免主号风控风险）；
 2. 在 NapCatQQ 网络配置中新增 **OneBot v11 WebSocket Server**，端口 `3001`，并设置 `Access Token`（与 `.env` 中的 `ONEBOT_ACCESS_TOKEN` 一致）。
 
-## 3. 在宿主机安装 `agy` 与项目依赖
+## 3. 在宿主机安装 AI CLI 与项目依赖
 
-1. 安装并登录 Antigravity CLI：
-   ```bash
-   agy login
-   ```
+1. 根据你在 `.env` / `projects.yaml` 中选择的 `agent_provider`，安装并登录对应 CLI 工具：
+   - **`agy`**（默认）：安装 Antigravity CLI 并执行 `agy login`
+   - **`codex`**：安装 OpenAI Codex CLI 并配置好凭据
+   - **`opencode`**：安装 OpenCode CLI 并配置好模型 Provider
 2. 克隆你的毕设仓库（如 `/srv/projects/my-thesis`），确保 `git pull --ff-only` 可无交互运行。
 3. 安装 `qq-thesis-bot`：
    ```bash

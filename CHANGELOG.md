@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2.0 (2026-12-23)
+
+### Features
+- Pluggable multi-agent CLI runner (`agent_runner.py`) supporting `agy`, `codex`, `opencode`, and `custom` CLI backends, configurable globally via `AGENT_PROVIDER` or per project via `agent_provider`.
+- Expanded `README.md` with full `.env` and `projects.yaml` configuration parameter tables, multi-agent comparison, and prompt template variables.
+
+### License
+- Switched `LICENSE` to **MIT + NO CLAUDE License (MITNC-1.0)** (`LicenseRef-MITNC-1.0`).
+
 ## v0.1.0 (2026-12-23)
 
 ### Features
